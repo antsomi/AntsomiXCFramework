@@ -7,5 +7,4 @@ framework module AntsomiFramework {
 
 module AntsomiFramework.Swift {
   header "AntsomiFramework-Swift.h"
-  requires objc
 }
