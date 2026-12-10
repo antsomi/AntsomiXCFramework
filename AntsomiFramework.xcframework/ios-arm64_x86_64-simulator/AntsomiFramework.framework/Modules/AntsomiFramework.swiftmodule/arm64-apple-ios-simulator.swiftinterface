@@ -752,6 +752,7 @@ public func AntsomiStoreLastNotificationJSON(_ cstr: Swift::UnsafePointer<Swift:
   @objc public func getPropsId() -> Swift::String
   @objc public func getCustomerProperties() -> [Swift::String : Any]?
   @objc public func getDeviceId() -> Swift::String
+  @objc public func getPersistentDeviceId() -> Swift::String?
   @objc public func getPortalId() -> Swift::String?
   @objc public func getAppGroupId() -> Swift::String?
   @objc public func appInboxInit(destinationId: Swift::String, audienceType: Swift::String)
@@ -1173,7 +1174,10 @@ public protocol HeaderValidator : AnyObject {
   func validate(headers: [Swift::String : Swift::String], key: Swift::String) -> (any Swift::Error)?
 }
 @objc @_inheritsConvenienceInitializers public class Context : ObjectiveC::NSObject {
-  public var deviceID: Swift::String?
+  public var deviceID: Swift::String? {
+    get
+    set
+  }
   public func execute() -> [Swift::String : Any]
   @objc override dynamic public init()
   @objc deinit

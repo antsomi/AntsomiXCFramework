@@ -416,7 +416,11 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) Antsomi * _Nonnull sha
 - (NSString * _Nonnull)getCustomerId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nonnull)getPropsId SWIFT_WARN_UNUSED_RESULT;
 - (NSDictionary<NSString *, id> * _Nullable)getCustomerProperties SWIFT_WARN_UNUSED_RESULT;
+/// Returns the Keychain-backed device ID, or an empty string if it is unavailable.
 - (NSString * _Nonnull)getDeviceId SWIFT_WARN_UNUSED_RESULT;
+/// Returns the app’s Keychain-backed device ID, seeded from IDFV on first use.
+/// Returns nil if the ID is unavailable. Keychain retention after uninstall is best effort.
+- (NSString * _Nullable)getPersistentDeviceId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nullable)getPortalId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nullable)getAppGroupId SWIFT_WARN_UNUSED_RESULT;
 - (void)appInboxInitWithDestinationId:(NSString * _Nonnull)destinationId audienceType:(NSString * _Nonnull)audienceType;
@@ -1460,7 +1464,11 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) Antsomi * _Nonnull sha
 - (NSString * _Nonnull)getCustomerId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nonnull)getPropsId SWIFT_WARN_UNUSED_RESULT;
 - (NSDictionary<NSString *, id> * _Nullable)getCustomerProperties SWIFT_WARN_UNUSED_RESULT;
+/// Returns the Keychain-backed device ID, or an empty string if it is unavailable.
 - (NSString * _Nonnull)getDeviceId SWIFT_WARN_UNUSED_RESULT;
+/// Returns the app’s Keychain-backed device ID, seeded from IDFV on first use.
+/// Returns nil if the ID is unavailable. Keychain retention after uninstall is best effort.
+- (NSString * _Nullable)getPersistentDeviceId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nullable)getPortalId SWIFT_WARN_UNUSED_RESULT;
 - (NSString * _Nullable)getAppGroupId SWIFT_WARN_UNUSED_RESULT;
 - (void)appInboxInitWithDestinationId:(NSString * _Nonnull)destinationId audienceType:(NSString * _Nonnull)audienceType;
