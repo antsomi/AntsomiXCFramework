@@ -3,7 +3,7 @@ Pod::Spec.new do |spec|
 
 
   spec.name         = "AntsomiFramework"
-  spec.version      = "1.2.2"
+  spec.version      = "1.2.3"
   spec.summary      = "Antsomi SDK for IOS"
 
   spec.description  = <<-DESC
