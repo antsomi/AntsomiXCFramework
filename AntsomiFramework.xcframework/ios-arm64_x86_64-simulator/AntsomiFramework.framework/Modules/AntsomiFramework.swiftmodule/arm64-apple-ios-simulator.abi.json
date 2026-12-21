@@ -11027,6 +11027,72 @@
           },
           {
             "kind": "Function",
+            "name": "viewDidAppear",
+            "printedName": "viewDidAppear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AntsomiFramework@objc(cs)GamificationViewController(im)viewDidAppear:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC13viewDidAppearyySbF",
+            "moduleName": "AntsomiFramework",
+            "overriding": true,
+            "objc_name": "viewDidAppear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewWillDisappear",
+            "printedName": "viewWillDisappear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AntsomiFramework@objc(cs)GamificationViewController(im)viewWillDisappear:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC17viewWillDisappearyySbF",
+            "moduleName": "AntsomiFramework",
+            "overriding": true,
+            "objc_name": "viewWillDisappear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "viewDidDisappear",
             "printedName": "viewDidDisappear(_:)",
             "children": [
@@ -11048,6 +11114,110 @@
             "moduleName": "AntsomiFramework",
             "overriding": true,
             "objc_name": "viewDidDisappear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewWillTransition",
+            "printedName": "viewWillTransition(to:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewControllerTransitionCoordinator",
+                "printedName": "any UIKit.UIViewControllerTransitionCoordinator",
+                "usr": "c:objc(pl)UIViewControllerTransitionCoordinator"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AntsomiFramework@objc(cs)GamificationViewController(im)viewWillTransitionToSize:withTransitionCoordinator:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC18viewWillTransition2to4withySo6CGSizeV_So06UIVieweH11Coordinator_ptF",
+            "moduleName": "AntsomiFramework",
+            "overriding": true,
+            "objc_name": "viewWillTransitionToSize:withTransitionCoordinator:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "present",
+            "printedName": "present(_:animated:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AntsomiFramework@objc(cs)GamificationViewController(im)presentViewController:animated:completion:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC7present_8animated10completionySo06UIViewE0C_SbyycSgtF",
+            "moduleName": "AntsomiFramework",
+            "overriding": true,
+            "objc_name": "presentViewController:animated:completion:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
@@ -11538,6 +11708,130 @@
           {
             "kind": "Function",
             "name": "webView",
+            "printedName": "webView(_:didStartProvisionalNavigation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "WebKit.WKNavigation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKNavigation",
+                    "printedName": "WebKit.WKNavigation",
+                    "usr": "c:objc(cs)WKNavigation"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@AntsomiFramework@objc(cs)GamificationViewController(im)webView:didStartProvisionalNavigation:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC03webD0_29didStartProvisionalNavigationySo05WKWebD0C_So12WKNavigationCSgtF",
+            "moduleName": "AntsomiFramework",
+            "objc_name": "webView:didStartProvisionalNavigation:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:didCommit:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "WebKit.WKNavigation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKNavigation",
+                    "printedName": "WebKit.WKNavigation",
+                    "usr": "c:objc(cs)WKNavigation"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@AntsomiFramework@objc(cs)GamificationViewController(im)webView:didCommitNavigation:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC03webD0_9didCommitySo05WKWebD0C_So12WKNavigationCSgtF",
+            "moduleName": "AntsomiFramework",
+            "objc_name": "webView:didCommitNavigation:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webViewWebContentProcessDidTerminate",
+            "printedName": "webViewWebContentProcessDidTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@AntsomiFramework@objc(cs)GamificationViewController(im)webViewWebContentProcessDidTerminate:",
+            "mangledName": "$s16AntsomiFramework26GamificationViewControllerC03webD29WebContentProcessDidTerminateyySo05WKWebD0CF",
+            "moduleName": "AntsomiFramework",
+            "objc_name": "webViewWebContentProcessDidTerminate:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
             "printedName": "webView(_:didFinish:)",
             "children": [
               {
@@ -11860,6 +12154,55 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "AudioToolbox",
+        "printedName": "AudioToolbox",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreFoundation",
+        "printedName": "CoreFoundation",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreHaptics",
+        "printedName": "CoreHaptics",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "simd",
+        "printedName": "simd",
         "declKind": "Import",
         "moduleName": "AntsomiFramework"
       },
@@ -63771,224 +64114,245 @@
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4264,
+      "offset": 4798,
       "length": 22,
       "value": "\"startScreenRecording\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4307,
+      "offset": 4841,
       "length": 21,
       "value": "\"stopScreenRecording\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4350,
+      "offset": 4884,
       "length": 22,
       "value": "\"shareScreenRecording\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4463,
+      "offset": 4997,
       "length": 17,
       "value": "\"unsupported_api\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4511,
+      "offset": 5045,
       "length": 17,
       "value": "\"invalid_payload\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4561,
+      "offset": 5095,
       "length": 19,
       "value": "\"permission_prompt\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4613,
+      "offset": 5147,
       "length": 19,
       "value": "\"permission_denied\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4671,
+      "offset": 5205,
       "length": 26,
       "value": "\"recording_already_active\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4730,
+      "offset": 5264,
       "length": 19,
       "value": "\"recording_started\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4780,
+      "offset": 5314,
       "length": 17,
       "value": "\"recording_saved\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4830,
+      "offset": 5364,
       "length": 19,
       "value": "\"recording_missing\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4878,
+      "offset": 5412,
       "length": 15,
       "value": "\"not_recording\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4921,
+      "offset": 5455,
       "length": 14,
       "value": "\"share_opened\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4963,
+      "offset": 5497,
       "length": 14,
       "value": "\"share_failed\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 4999,
+      "offset": 5533,
       "length": 7,
       "value": "\"error\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 7599,
+      "offset": 8133,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7736,
+      "offset": 8270,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7779,
+      "offset": 8313,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 7834,
+      "offset": 8368,
       "length": 3,
       "value": "0.2"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 7882,
+      "offset": 8416,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8132,
+      "offset": 8666,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8242,
+      "offset": 8776,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 8558,
+      "offset": 9092,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 8619,
+      "offset": 9153,
       "length": 41,
       "value": "\"com.antsomi.gamification.recordingMerge\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 8734,
+      "offset": 9268,
       "length": 39,
       "value": "\"com.antsomi.gamification.webShareFile\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "Dictionary",
-      "offset": 8860,
+      "offset": 9394,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "Dictionary",
-      "offset": 8937,
+      "offset": 9471,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8989,
+      "offset": 9523,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9660,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9699,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9743,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "StringLiteral",
-      "offset": 9695,
+      "offset": 10775,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 11835,
+      "offset": 17115,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 11929,
+      "offset": 17209,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 92330,
+      "offset": 98127,
       "length": 1,
       "value": "0"
     },
@@ -64033,6 +64397,321 @@
       "offset": 10890,
       "length": 15,
       "value": "\"photo_library\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 390,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 412,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "Array",
+      "offset": 469,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 503,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 532,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 552,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 4614,
+      "length": 7,
+      "value": "9.80665"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 6980,
+      "length": 7,
+      "value": "\"https\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7046,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7050,
+      "length": 3,
+      "value": "443"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 7148,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 7544,
+      "length": 19,
+      "value": "\"antsomiGameMotion\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7741,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7951,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7984,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8014,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8051,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8082,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8118,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8322,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8348,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "Array",
+      "offset": 9382,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9410,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9498,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9725,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9767,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "Dictionary",
+      "offset": 9823,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18060,
+      "length": 7,
+      "value": "\"error\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18085,
+      "length": 17,
+      "value": "\"invalid_request\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18209,
+      "length": 7,
+      "value": "\"error\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18234,
+      "length": 21,
+      "value": "\"subscription_active\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18384,
+      "length": 13,
+      "value": "\"unavailable\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18429,
+      "length": 17,
+      "value": "\"screen_inactive\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 18449,
+      "length": 13,
+      "value": "\"page_hidden\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 18740,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 18746,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18752,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 25923,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 25952,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26151,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 26213,
+      "length": 19,
+      "value": "\"sensor_no_samples\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 26373,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "FloatLiteral",
+      "offset": 26402,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26408,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/GamificationMotion.swift",
+      "kind": "StringLiteral",
+      "offset": 34310,
+      "length": 5191,
+      "value": "\"(() => {\n    if (window.top !== window) return;\n    const bridge = window.webkit?.messageHandlers?.antsomiGameMotion;\n    if (!bridge) return;\n    const post = window.postMessage.bind(window);\n    const dispatch = window.dispatchEvent.bind(window);\n    const MotionMessageEvent = window.MessageEvent;\n    const clock = performance.now.bind(performance);\n    let nonce, origin, active;\n    let fence = 0, lastSerial = 0, visibilityEpoch = 0;\n\n    function send(action, fields = {}) {\n        return bridge.postMessage({ ...fields, action, nonce });\n    }\n\n    document.addEventListener('visibilitychange', () => {\n        visibilityEpoch++;\n        if (nonce) send('visibility', { visible: !document.hidden }).catch(() => {});\n    }, true);\n    window.addEventListener('pagehide', () => {\n        if (nonce) send('pagehide').catch(() => {});\n        nonce = active = undefined;\n    }, true);\n\n    function command(action, json) {\n        if (!nonce || origin !== location.origin || typeof json !== 'string') return;\n        if (action === 'stop' && active) {\n            try {\n                const request = JSON.parse(json);\n                if (request?.mode === active.mode && request.subscriptionId === active.id) {\n                    active = undefined;\n                }\n            } catch {}\n        }\n        send(action, { json }).catch(() => {});\n    }\n\n    async function receive(doc, action, nextFence, values) {\n        if (!nonce || doc !== nonce || location.origin !== origin || nextFence < fence) return false;\n        if (action === 'invalidate') {\n            nonce = active = undefined;\n            return true;\n        }\n        if (nextFence !== fence) {\n            fence = nextFence;\n            active = undefined;\n        }\n        const payload = values.payload;\n        if (action === 'data') {\n            post(payload, origin);\n            return true;\n        }\n        if (action === 'status') {\n            if (payload.status === 'started') {\n                const mode = payload.channels ? 'motion' : payload.sampleRateHz ? 'tilt' : 'shake';\n                active = { id: payload.subscriptionId, generation: payload.generation, mode };\n            }\n            dispatch(new MotionMessageEvent('message', { data: payload, origin, source: window }));\n            return true;\n        }\n        if (action !== 'sample' || document.hidden || values.serial <= lastSerial ||\n            active?.id !== payload.subscriptionId || active.generation !== payload.generation) return false;\n\n        lastSerial = values.serial;\n        const epoch = visibilityEpoch;\n        const requestedAt = clock();\n        let remaining;\n        try {\n            remaining = await send('validate', {\n                serial: values.serial, fence, id: active.id, generation: active.generation\n            });\n        } catch { return false; }\n        const deadline = requestedAt + remaining;\n        if (!(remaining > 0) || clock() > deadline || nonce !== doc || fence !== nextFence ||\n            visibilityEpoch !== epoch || document.hidden || values.serial !== lastSerial ||\n            active?.id !== payload.subscriptionId || active.generation !== payload.generation) return false;\n\n        \/\/ Dispatch in this task so an approved sample cannot wait in a second WebView queue.\n        if (location.origin !== origin) return false;\n        dispatch(new MotionMessageEvent('message', { data: payload, origin, source: window }));\n        return true;\n    }\n\n    async function install(doc, trustedOrigin) {\n        if (nonce || window.top !== window || location.origin !== trustedOrigin || !window.AntsomiSDK) return false;\n        nonce = doc;\n        origin = trustedOrigin;\n        fence = lastSerial = 0;\n        const expired = new Promise(resolve => setTimeout(() => resolve(false), 2000));\n        const accepted = await Promise.race([send('ready', { visible: !document.hidden }).catch(() => false), expired]);\n        if (!accepted || nonce !== doc || location.origin !== origin) {\n            if (nonce === doc) nonce = undefined;\n            return false;\n        }\n        window.AntsomiSDK.startMotion = json => command('start', json);\n        window.AntsomiSDK.stopMotion = json => command('stop', json);\n        window.AntsomiSDK.vibrate = (level) => {\n            if (!nonce || origin !== location.origin || document.hidden) return false;\n            if (level !== undefined && !['light', 'medium', 'heavy'].includes(level)) return false;\n            send('vibrate', level === undefined ? {} : { level }).catch(() => {});\n            return true;\n        };\n        return true;\n    }\n\n    Object.defineProperties(window, {\n        __antsomiMotionInstall: { value: install },\n        __antsomiMotionReceive: { value: receive }\n    });\n})();\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/StarScream\/Framer\/Framer.swift",
@@ -64767,7 +65446,7 @@
       "kind": "StringLiteral",
       "offset": 2152,
       "length": 7,
-      "value": "\"1.2.3\""
+      "value": "\"1.2.4\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
